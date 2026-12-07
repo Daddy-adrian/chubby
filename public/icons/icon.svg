@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#C5D5C8" />
+  <circle cx="256" cy="256" r="168" fill="#FFFFFF" />
+  <!-- Macro ring segments -->
+  <circle cx="256" cy="256" r="118" fill="none" stroke="#f0f3f5" stroke-width="34" />
+  <circle
+    cx="256"
+    cy="256"
+    r="118"
+    fill="none"
+    stroke="#76c893"
+    stroke-width="34"
+    stroke-linecap="round"
+    stroke-dasharray="430 742"
+    transform="rotate(-90 256 256)"
+  />
+  <circle
+    cx="256"
+    cy="256"
+    r="118"
+    fill="none"
+    stroke="#ffb5a7"
+    stroke-width="34"
+    stroke-linecap="round"
+    stroke-dasharray="190 742"
+    stroke-dashoffset="-470"
+    transform="rotate(-90 256 256)"
+  />
+  <!-- Center M -->
+  <text
+    x="256"
+    y="282"
+    text-anchor="middle"
+    font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Rounded', ui-rounded, sans-serif"
+    font-size="108"
+    font-weight="800"
+    fill="#2b2d42"
+  >M</text>
+</svg>

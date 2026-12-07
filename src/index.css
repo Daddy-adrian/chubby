@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light only;
+  --pastel-bg: #C5D5C8;
+  --pastel-card: #FFFFFF;
+  --pastel-text: #2b2d42;
+  --pastel-text-muted: #6c7a89;
+  --macro-calories: #76c893;
+  --macro-calories-text: #00b894;
+  --macro-protein: #ffb5a7;
+  --macro-protein-text: #d63031;
+  --macro-carbs: #a8dadc;
+  --macro-fats: #b3d89c;
+  --macro-fiber: #81c784;
+  --progress-track: #f0f3f5;
+  --habit-indigo: #5e60ce;
+  --habit-pink: #f72585;
+  --timer-peach: #f7a072;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: var(--pastel-bg);
+  color: var(--pastel-text);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", ui-rounded, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color-scheme: light only;
+  overflow-x: clip;
+}
+
+/* Prevent iOS Safari auto-zoom on form controls */
+input,
+select,
+textarea {
+  font-size: 16px;
+  font-family: inherit;
+  color: var(--pastel-text);
+  color-scheme: light;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.soft-card {
+  background-color: var(--pastel-card);
+  padding: 16px;
+  border-radius: 24px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.04);
+}
+
+.compact-row-card {
+  background-color: var(--pastel-card);
+  border-radius: 12px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+}
+
+.habit-card {
+  background-color: var(--pastel-card);
+  border-radius: 16px;
+  padding: 10px 12px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.015);
+}
+
+.ios-input {
+  background-color: #f4f6f8;
+  border: 1px solid rgba(43, 45, 66, 0.08);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-size: 16px;
+  color: var(--pastel-text);
+  outline: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.ios-input:focus {
+  border-color: var(--macro-calories);
+  background-color: #ffffff;
+}
+
+.ios-select {
+  appearance: none;
+  -webkit-appearance: none;
+  background-color: #ffffff;
+  border: 1px solid rgba(43, 45, 66, 0.08);
+  border-radius: 14px;
+  padding: 12px 38px 12px 14px;
+  font-size: 16px;
+  color: var(--pastel-text);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%236c7a89' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  width: 100%;
+  outline: none;
+}
+
+.ios-select:focus {
+  border-color: var(--macro-calories);
+}
+
+/* Native <dialog> modal scroll containment per Modern Web Guidance */
+dialog.ios-dialog {
+  padding: 0;
+  border: none;
+  background: transparent;
+  max-width: 100vw;
+  max-height: 100dvh;
+  margin: auto;
+  overflow: visible;
+}
+
+dialog.ios-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.ios-dialog::backdrop {
+  background: rgba(20, 28, 24, 0.42);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+dialog.ios-sheet {
+  padding: 0;
+  border: none;
+  background: transparent;
+  width: 100%;
+  max-width: 480px;
+  max-height: 92dvh;
+  margin: auto auto 0 auto;
+  overflow: visible;
+}
+
+dialog.ios-sheet:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.ios-sheet::backdrop {
+  background: rgba(20, 28, 24, 0.42);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.safe-top {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.main-scroll-padding {
+  padding-bottom: calc(92px + env(safe-area-inset-bottom, 0px));
+}
